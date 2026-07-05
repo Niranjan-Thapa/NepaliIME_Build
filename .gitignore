@@ -1,0 +1,22 @@
+# --- macOS System Files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Xcode Build Artifacts & Personal Data ---
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+
+# --- Large Database & Source Data Files (CRUCIAL for Privacy) ---
+*.db
+*.csv
+*.json
+*.zip
+nepali-transliteration/
+
+# --- Executables & Log Files ---
+*.log
+.deploy.sh.swp
